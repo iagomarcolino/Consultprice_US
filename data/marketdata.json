@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T11:02:58.053500+00:00",
+  "generated_at_utc": "2026-12-04T14:17:40.200674+00:00",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -123,8 +123,8 @@
     {
       "symbol": "LITE",
       "name": "Lumentum Holdings",
-      "price": 612.640015,
-      "vol_annual": 0.90742666
+      "price": null,
+      "vol_annual": null
     },
     {
       "symbol": "KLAC",
@@ -154,7 +154,7 @@
       "symbol": "ROKU",
       "name": "Roku",
       "price": 160.520004,
-      "vol_annual": 0.14821827
+      "vol_annual": null
     },
     {
       "symbol": "HOOD",
