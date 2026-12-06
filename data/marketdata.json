@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T15:11:17.937393+00:00",
+  "generated_at_utc": "2026-12-06T15:12:45.174158+00:00",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -154,7 +154,7 @@
       "symbol": "ROKU",
       "name": "Roku",
       "price": 160.520004,
-      "vol_annual": null
+      "vol_annual": 0.14821827
     },
     {
       "symbol": "HOOD",
