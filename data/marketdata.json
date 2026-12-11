@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T21:56:21.320816+00:00",
+  "generated_at_utc": "2026-12-11T11:33:55.297239+00:00",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -339,8 +339,8 @@
     {
       "symbol": "ADBE",
       "name": "Adobe",
-      "price": 204.014999,
-      "vol_annual": 0.3747082
+      "price": 204.020004,
+      "vol_annual": 0.37470744
     },
     {
       "symbol": "TER",
