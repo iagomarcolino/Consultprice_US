@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T22:50:24.477372+00:00",
+  "generated_at_utc": "2026-12-12T11:51:10.904694+00:00",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -447,8 +447,8 @@
     {
       "symbol": "RGNT",
       "name": "Regentis Biomaterials",
-      "price": 1.0912,
-      "vol_annual": 2.28355861
+      "price": 1.091,
+      "vol_annual": 2.28355458
     },
     {
       "symbol": "GLW",
@@ -489,8 +489,8 @@
     {
       "symbol": "AMGN",
       "name": "Amgen",
-      "price": 472.320007,
-      "vol_annual": 0.28528422
+      "price": null,
+      "vol_annual": null
     },
     {
       "symbol": "COIN",
