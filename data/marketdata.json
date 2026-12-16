@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T01:53:07.218162+00:00",
+  "generated_at_utc": "2026-12-16T09:50:30.048806+00:00",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -507,8 +507,8 @@
     {
       "symbol": "LIN",
       "name": "Linde",
-      "price": null,
-      "vol_annual": null
+      "price": 500.690002,
+      "vol_annual": 0.17721139
     },
     {
       "symbol": "INTU",
