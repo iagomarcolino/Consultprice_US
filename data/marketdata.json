@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T13:28:15.635893+00:00",
+  "generated_at_utc": "2026-12-23T02:19:54.356759+00:00",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -16,139 +16,139 @@
       "symbol": "MU",
       "name": "Micron Technology",
       "price": 800.0,
-      "vol_annual": 0.77083298
+      "vol_annual": 0.77146669
     },
     {
       "symbol": "NVDA",
       "name": "NVIDIA",
       "price": 141.440002,
-      "vol_annual": 0.46282527
+      "vol_annual": 0.46314627
     },
     {
       "symbol": "SNDK",
       "name": "SanDisk",
       "price": 91.849998,
-      "vol_annual": 1.05831704
+      "vol_annual": 1.05897422
     },
     {
       "symbol": "TSLA",
       "name": "Tesla",
       "price": 391.540009,
-      "vol_annual": 0.50132901
+      "vol_annual": 0.50148222
     },
     {
       "symbol": "AMD",
       "name": "Advanced Micro Devices",
       "price": 504.940002,
-      "vol_annual": 0.7118911
+      "vol_annual": 0.71266415
     },
     {
       "symbol": "INTC",
       "name": "Intel",
       "price": 59.200001,
-      "vol_annual": 0.78339365
+      "vol_annual": 0.78400931
     },
     {
       "symbol": "MRVL",
       "name": "Marvell Technology",
       "price": 174.899994,
-      "vol_annual": 0.78040328
+      "vol_annual": 0.78114739
     },
     {
       "symbol": "AAPL",
       "name": "Apple",
       "price": 342.01001,
-      "vol_annual": 0.24101474
+      "vol_annual": 0.24051956
     },
     {
       "symbol": "MSFT",
       "name": "Microsoft",
       "price": 458.76001,
-      "vol_annual": 0.29593676
+      "vol_annual": 0.29614672
     },
     {
       "symbol": "AVGO",
       "name": "Broadcom",
       "price": 399.790009,
-      "vol_annual": 0.47909063
+      "vol_annual": 0.47962967
     },
     {
       "symbol": "META",
       "name": "Meta Platforms",
       "price": 722.48999,
-      "vol_annual": 0.39395309
+      "vol_annual": 0.39444248
     },
     {
       "symbol": "AMZN",
       "name": "Amazon",
       "price": 269.619995,
-      "vol_annual": 0.32816159
+      "vol_annual": 0.32834907
     },
     {
       "symbol": "AMAT",
       "name": "Applied Materials",
       "price": 317.75,
-      "vol_annual": 0.59735057
+      "vol_annual": 0.59782153
     },
     {
       "symbol": "GOOG",
       "name": "Alphabet Class C",
       "price": 285.869995,
-      "vol_annual": 0.32047543
+      "vol_annual": 0.3201607
     },
     {
       "symbol": "WDC",
       "name": "Western Digital",
       "price": 366.450012,
-      "vol_annual": 0.75240908
+      "vol_annual": 0.75303116
     },
     {
       "symbol": "STX",
       "name": "Seagate Technology",
       "price": 611.679993,
-      "vol_annual": 0.7198694
+      "vol_annual": 0.72041929
     },
     {
       "symbol": "PLTR",
       "name": "Palantir",
       "price": 207.039993,
-      "vol_annual": 0.56396378
+      "vol_annual": 0.56368058
     },
     {
       "symbol": "LRCX",
       "name": "Lam Research",
       "price": 191.130005,
-      "vol_annual": 0.63372837
+      "vol_annual": 0.63432525
     },
     {
       "symbol": "LITE",
       "name": "Lumentum Holdings",
       "price": 688.780029,
-      "vol_annual": 0.91232041
+      "vol_annual": 0.91332022
     },
     {
       "symbol": "KLAC",
       "name": "KLA Corporation",
       "price": 147.039993,
-      "vol_annual": 0.5928911
+      "vol_annual": 0.59349974
     },
     {
       "symbol": "NBIS",
       "name": "Nebius Group",
       "price": 99.370003,
-      "vol_annual": 1.09488535
+      "vol_annual": 1.09624498
     },
     {
       "symbol": "APP",
       "name": "AppLovin",
       "price": 496.160004,
-      "vol_annual": 0.73717622
+      "vol_annual": 0.73802165
     },
     {
       "symbol": "ORCL",
       "name": "Oracle",
       "price": 120.980003,
-      "vol_annual": 0.62195125
+      "vol_annual": 0.62254935
     },
     {
       "symbol": "ROKU",
@@ -160,145 +160,145 @@
       "symbol": "HOOD",
       "name": "Robinhood Markets",
       "price": 75.050003,
-      "vol_annual": 0.684622
+      "vol_annual": 0.68535467
     },
     {
       "symbol": "LLY",
       "name": "Eli Lilly",
       "price": 1314.469971,
-      "vol_annual": 0.35421519
+      "vol_annual": 0.35377583
     },
     {
       "symbol": "GEV",
       "name": "GE Vernova",
       "price": 822.169983,
-      "vol_annual": 0.52436567
+      "vol_annual": 0.52500983
     },
     {
       "symbol": "XOM",
       "name": "Exxon Mobil",
       "price": 155.899994,
-      "vol_annual": 0.25190077
+      "vol_annual": 0.25199257
     },
     {
       "symbol": "RKLB",
       "name": "Rocket Lab",
       "price": 61.119999,
-      "vol_annual": 0.88527291
+      "vol_annual": 0.88595767
     },
     {
       "symbol": "QCOM",
       "name": "Qualcomm",
       "price": 165.149994,
-      "vol_annual": 0.50424877
+      "vol_annual": 0.50470912
     },
     {
       "symbol": "NFLX",
       "name": "Netflix",
       "price": 63.07,
-      "vol_annual": 0.33639401
+      "vol_annual": 0.3368039
     },
     {
       "symbol": "DELL",
       "name": "Dell Technologies",
       "price": 355.679993,
-      "vol_annual": 0.71532442
+      "vol_annual": 0.71598588
     },
     {
       "symbol": "AAOI",
       "name": "Applied Optoelectronics",
       "price": 34.400002,
-      "vol_annual": 1.29467102
+      "vol_annual": 1.2935135
     },
     {
       "symbol": "AAL",
       "name": "American Airlines",
       "price": 12.15,
-      "vol_annual": 0.48172561
+      "vol_annual": 0.48147945
     },
     {
       "symbol": "UNH",
       "name": "UnitedHealth Group",
       "price": 348.730011,
-      "vol_annual": 0.37418028
+      "vol_annual": 0.37160361
     },
     {
       "symbol": "CSCO",
       "name": "Cisco Systems",
       "price": 131.5,
-      "vol_annual": 0.33944586
+      "vol_annual": 0.33984679
     },
     {
       "symbol": "MSTR",
       "name": "Strategy Inc.",
       "price": 57.98,
-      "vol_annual": 0.76225778
+      "vol_annual": 0.76284732
     },
     {
       "symbol": "JPM",
       "name": "JPMorgan Chase",
       "price": 305.929993,
-      "vol_annual": 0.21573628
+      "vol_annual": 0.2155315
     },
     {
       "symbol": "GS",
       "name": "Goldman Sachs",
       "price": 820.700012,
-      "vol_annual": 0.30414468
+      "vol_annual": 0.30399687
     },
     {
       "symbol": "BE",
       "name": "Bloom Energy",
       "price": 210.720001,
-      "vol_annual": 1.08048281
+      "vol_annual": 1.08097662
     },
     {
       "symbol": "WMT",
       "name": "Walmart",
       "price": 121.660004,
-      "vol_annual": 0.24166456
+      "vol_annual": 0.24168618
     },
     {
       "symbol": "NOW",
       "name": "ServiceNow",
       "price": 78.589996,
-      "vol_annual": 0.56214974
+      "vol_annual": 0.56284555
     },
     {
       "symbol": "CRWV",
       "name": "CoreWeave",
       "price": 54.860001,
-      "vol_annual": 1.04899891
+      "vol_annual": 1.04097467
     },
     {
       "symbol": "TXN",
       "name": "Texas Instruments",
       "price": 299.029999,
-      "vol_annual": 0.4380776
+      "vol_annual": 0.43837412
     },
     {
       "symbol": "CAT",
       "name": "Caterpillar",
       "price": 581.440002,
-      "vol_annual": 0.3880603
+      "vol_annual": 0.38817179
     },
     {
       "symbol": "CRM",
       "name": "Salesforce",
       "price": 155.350006,
-      "vol_annual": 0.42071161
+      "vol_annual": 0.42097631
     },
     {
       "symbol": "V",
       "name": "Visa",
       "price": 432.700012,
-      "vol_annual": 0.2184102
+      "vol_annual": 0.2178476
     },
     {
       "symbol": "COHR",
       "name": "Coherent",
       "price": 284.540009,
-      "vol_annual": 0.84922031
+      "vol_annual": 0.85028796
     },
     {
       "symbol": "SATS",
@@ -310,139 +310,139 @@
       "symbol": "PANW",
       "name": "Palo Alto Networks",
       "price": 493.26001,
-      "vol_annual": 0.47691267
+      "vol_annual": 0.47397526
     },
     {
       "symbol": "ASTS",
       "name": "AST SpaceMobile",
       "price": 32.830002,
-      "vol_annual": 1.03582485
+      "vol_annual": 1.03636717
     },
     {
       "symbol": "ALAB",
       "name": "Astera Labs",
       "price": 224.490005,
-      "vol_annual": 0.99718097
+      "vol_annual": 0.99820868
     },
     {
       "symbol": "CRDO",
       "name": "Credo Technology Group",
       "price": 100.830002,
-      "vol_annual": 0.94708407
+      "vol_annual": 0.94800727
     },
     {
       "symbol": "IREN",
       "name": "IREN Limited",
       "price": 13.5,
-      "vol_annual": 1.06719596
+      "vol_annual": 1.06825528
     },
     {
       "symbol": "ADBE",
       "name": "Adobe",
       "price": 202.610001,
-      "vol_annual": 0.37443605
+      "vol_annual": 0.37486812
     },
     {
       "symbol": "TER",
       "name": "Teradyne",
       "price": 244.309998,
-      "vol_annual": 0.74526283
+      "vol_annual": 0.74573128
     },
     {
       "symbol": "BA",
       "name": "Boeing",
       "price": 161.179993,
-      "vol_annual": 0.33152188
+      "vol_annual": 0.33151313
     },
     {
       "symbol": "ADI",
       "name": "Analog Devices",
       "price": 368.220001,
-      "vol_annual": 0.41358516
+      "vol_annual": 0.41400579
     },
     {
       "symbol": "IBM",
       "name": "IBM",
       "price": 281.440002,
-      "vol_annual": 0.44178871
+      "vol_annual": 0.44195839
     },
     {
       "symbol": "MA",
       "name": "Mastercard",
       "price": 658.98999,
-      "vol_annual": 0.22167458
+      "vol_annual": 0.22135466
     },
     {
       "symbol": "SMCI",
       "name": "Super Micro Computer",
       "price": 26.450001,
-      "vol_annual": 0.87812457
+      "vol_annual": 0.87899759
     },
     {
       "symbol": "HON",
       "name": "Honeywell",
       "price": 229.600006,
-      "vol_annual": 0.25635507
+      "vol_annual": 0.25642219
     },
     {
       "symbol": "COST",
       "name": "Costco",
       "price": 1030.560059,
-      "vol_annual": 0.1939347
+      "vol_annual": 0.1939747
     },
     {
       "symbol": "CVX",
       "name": "Chevron",
       "price": 204.289993,
-      "vol_annual": 0.23420162
+      "vol_annual": 0.2342478
     },
     {
       "symbol": "CIEN",
       "name": "Ciena",
       "price": 293.559998,
-      "vol_annual": 0.75414395
+      "vol_annual": 0.75496753
     },
     {
       "symbol": "JNJ",
       "name": "Johnson & Johnson",
       "price": 254.429993,
-      "vol_annual": 0.1974936
+      "vol_annual": 0.19771113
     },
     {
       "symbol": "C",
       "name": "Citigroup",
       "price": 110.650002,
-      "vol_annual": 0.27993762
+      "vol_annual": 0.27896178
     },
     {
       "symbol": "UBER",
       "name": "Uber",
       "price": 60.419998,
-      "vol_annual": 0.33322792
+      "vol_annual": 0.33251676
     },
     {
       "symbol": "GE",
       "name": "GE Aerospace",
       "price": 349.220001,
-      "vol_annual": 0.3163431
+      "vol_annual": 0.31667159
     },
     {
       "symbol": "BAC",
       "name": "Bank of America",
       "price": 46.900002,
-      "vol_annual": 0.21902143
+      "vol_annual": 0.21772352
     },
     {
       "symbol": "MRK",
       "name": "Merck",
       "price": 136.080002,
-      "vol_annual": 0.28726224
+      "vol_annual": 0.28740146
     },
     {
       "symbol": "CRWD",
       "name": "CrowdStrike",
       "price": 256.119995,
-      "vol_annual": 0.53209044
+      "vol_annual": 0.53253921
     },
     {
       "symbol": "RGNT",
@@ -454,121 +454,121 @@
       "symbol": "GLW",
       "name": "Corning",
       "price": 110.730003,
-      "vol_annual": 0.66643788
+      "vol_annual": 0.66727467
     },
     {
       "symbol": "VRT",
       "name": "Vertiv",
       "price": 195.080002,
-      "vol_annual": 0.65779113
+      "vol_annual": 0.65824028
     },
     {
       "symbol": "BKNG",
       "name": "Booking Holdings",
       "price": 151.25,
-      "vol_annual": 0.34347762
+      "vol_annual": 0.3439045
     },
     {
       "symbol": "KO",
       "name": "Coca-Cola",
       "price": 92.779999,
-      "vol_annual": 0.17660087
+      "vol_annual": 0.17681864
     },
     {
       "symbol": "IONQ",
       "name": "IonQ",
       "price": 36.23,
-      "vol_annual": 0.94599082
+      "vol_annual": 0.94629041
     },
     {
       "symbol": "HD",
       "name": "Home Depot",
       "price": 327.559998,
-      "vol_annual": 0.25037378
+      "vol_annual": 0.25035335
     },
     {
       "symbol": "AMGN",
       "name": "Amgen",
       "price": 470.130005,
-      "vol_annual": 0.28339243
+      "vol_annual": 0.28350411
     },
     {
       "symbol": "COIN",
       "name": "Coinbase",
       "price": 96.830002,
-      "vol_annual": 0.70708199
+      "vol_annual": 0.70795181
     },
     {
       "symbol": "HPE",
       "name": "Hewlett Packard Enterprise",
       "price": 48.459999,
-      "vol_annual": 0.57699868
+      "vol_annual": 0.57763565
     },
     {
       "symbol": "LIN",
       "name": "Linde",
       "price": 500.5,
-      "vol_annual": 0.17790692
+      "vol_annual": 0.17796211
     },
     {
       "symbol": "INTU",
       "name": "Intuit",
       "price": 276.470001,
-      "vol_annual": 0.45684256
+      "vol_annual": 0.45726977
     },
     {
       "symbol": "APH",
       "name": "Amphenol",
       "price": 79.209999,
-      "vol_annual": 0.44348293
+      "vol_annual": 0.44398935
     },
     {
       "symbol": "SNOW",
       "name": "Snowflake",
       "price": 296.920013,
-      "vol_annual": 0.58877951
+      "vol_annual": 0.58925956
     },
     {
       "symbol": "COF",
       "name": "Capital One",
       "price": 170.369995,
-      "vol_annual": 0.29845618
+      "vol_annual": 0.29649317
     },
     {
       "symbol": "ON",
       "name": "ON Semiconductor",
       "price": 71.07,
-      "vol_annual": 0.62786226
+      "vol_annual": 0.62854111
     },
     {
       "symbol": "PG",
       "name": "Procter & Gamble",
       "price": 173.059998,
-      "vol_annual": 0.18847075
+      "vol_annual": 0.18870477
     },
     {
       "symbol": "DDOG",
       "name": "Datadog",
       "price": 204.139999,
-      "vol_annual": 0.64781153
+      "vol_annual": 0.64834377
     },
     {
       "symbol": "AXTI",
       "name": "AXT Inc.",
       "price": 40.700001,
-      "vol_annual": 1.39040272
+      "vol_annual": 1.39209801
     },
     {
       "symbol": "PEP",
       "name": "PepsiCo",
       "price": 136.830002,
-      "vol_annual": 0.21991119
+      "vol_annual": 0.21995509
     },
     {
       "symbol": "SOFI",
       "name": "SoFi Technologies",
       "price": 13.06,
-      "vol_annual": 0.55294943
+      "vol_annual": 0.55289923
     },
     {
       "symbol": "CRCL",
@@ -580,169 +580,169 @@
       "symbol": "FISV",
       "name": "Fiserv",
       "price": 48.720001,
-      "vol_annual": 0.59917004
+      "vol_annual": 0.59972904
     },
     {
       "symbol": "MS",
       "name": "Morgan Stanley",
       "price": 168.399994,
-      "vol_annual": 0.27350627
+      "vol_annual": 0.27274795
     },
     {
       "symbol": "MPWR",
       "name": "Monolithic Power Systems",
       "price": 1532.540039,
-      "vol_annual": 0.58393485
+      "vol_annual": 0.58406876
     },
     {
       "symbol": "MCD",
       "name": "McDonald's",
       "price": 281.540009,
-      "vol_annual": 0.19035461
+      "vol_annual": 0.19041897
     },
     {
       "symbol": "ANET",
       "name": "Arista Networks",
       "price": 230.669998,
-      "vol_annual": 0.5640557
+      "vol_annual": 0.56400803
     },
     {
       "symbol": "GOOGL",
       "name": "Alphabet Class A",
       "price": 290.160004,
-      "vol_annual": 0.3279467
+      "vol_annual": 0.32769785
     },
     {
       "symbol": "TSM",
       "name": "Taiwan Semiconductor Manufacturing",
       "price": 358.040009,
-      "vol_annual": 0.42269653
+      "vol_annual": 0.42314852
     },
     {
       "symbol": "ASML",
       "name": "ASML Holding",
       "price": 1408.560059,
-      "vol_annual": 0.45279375
+      "vol_annual": 0.45315638
     },
     {
       "symbol": "NVO",
       "name": "Novo Nordisk",
       "price": 38.139999,
-      "vol_annual": 0.47743428
+      "vol_annual": 0.4780338
     },
     {
       "symbol": "BRK-B",
       "name": "Berkshire Hathaway Class B",
       "price": 577.73999,
-      "vol_annual": 0.14626028
+      "vol_annual": 0.14641486
     },
     {
       "symbol": "ABBV",
       "name": "AbbVie",
       "price": 287.329987,
-      "vol_annual": 0.24223636
+      "vol_annual": 0.24212791
     },
     {
       "symbol": "TMO",
       "name": "Thermo Fisher Scientific",
       "price": 721.570007,
-      "vol_annual": 0.30589506
+      "vol_annual": 0.30465486
     },
     {
       "symbol": "ABT",
       "name": "Abbott Laboratories",
       "price": 105.550003,
-      "vol_annual": 0.26122533
+      "vol_annual": 0.2612651
     },
     {
       "symbol": "DHR",
       "name": "Danaher",
       "price": 238.5,
-      "vol_annual": 0.3019448
+      "vol_annual": 0.29882716
     },
     {
       "symbol": "ISRG",
       "name": "Intuitive Surgical",
       "price": 429.899994,
-      "vol_annual": 0.34655858
+      "vol_annual": 0.34670979
     },
     {
       "symbol": "VRTX",
       "name": "Vertex Pharmaceuticals",
       "price": 524.140015,
-      "vol_annual": 0.33427456
+      "vol_annual": 0.33398719
     },
     {
       "symbol": "GILD",
       "name": "Gilead Sciences",
       "price": 155.660004,
-      "vol_annual": 0.26961388
+      "vol_annual": 0.26973154
     },
     {
       "symbol": "REGN",
       "name": "Regeneron Pharmaceuticals",
       "price": 1029.859985,
-      "vol_annual": 0.37022466
+      "vol_annual": 0.37041326
     },
     {
       "symbol": "MDT",
       "name": "Medtronic",
       "price": 92.699997,
-      "vol_annual": 0.23451905
+      "vol_annual": 0.23408807
     },
     {
       "symbol": "CVS",
       "name": "CVS Health",
       "price": 79.110001,
-      "vol_annual": 0.31884498
+      "vol_annual": 0.31854845
     },
     {
       "symbol": "PFE",
       "name": "Pfizer",
       "price": 26.110001,
-      "vol_annual": 0.23648458
+      "vol_annual": 0.2361956
     },
     {
       "symbol": "BMY",
       "name": "Bristol Myers Squibb",
       "price": 55.75,
-      "vol_annual": 0.28298408
+      "vol_annual": 0.28294632
     },
     {
       "symbol": "AXP",
       "name": "American Express",
       "price": 299.529999,
-      "vol_annual": 0.25486494
+      "vol_annual": 0.25365636
     },
     {
       "symbol": "SCHW",
       "name": "Charles Schwab",
       "price": 94.040001,
-      "vol_annual": 0.24082665
+      "vol_annual": 0.2406905
     },
     {
       "symbol": "BLK",
       "name": "BlackRock",
       "price": 1117.800049,
-      "vol_annual": 0.26425377
+      "vol_annual": 0.26380091
     },
     {
       "symbol": "SPGI",
       "name": "S&P Global",
       "price": 465.429993,
-      "vol_annual": 0.28105774
+      "vol_annual": 0.280739
     },
     {
       "symbol": "CME",
       "name": "CME Group",
       "price": 313.809998,
-      "vol_annual": 0.22480073
+      "vol_annual": 0.22482489
     },
     {
       "symbol": "ICE",
       "name": "Intercontinental Exchange",
       "price": 177.5,
-      "vol_annual": 0.23100592
+      "vol_annual": 0.23118614
     },
     {
       "symbol": "MMC",
@@ -754,157 +754,157 @@
       "symbol": "CB",
       "name": "Chubb",
       "price": 355.369995,
-      "vol_annual": 0.1875403
+      "vol_annual": 0.1877197
     },
     {
       "symbol": "PGR",
       "name": "Progressive",
       "price": 224.520004,
-      "vol_annual": 0.25632126
+      "vol_annual": 0.25633657
     },
     {
       "symbol": "T",
       "name": "AT&T",
       "price": 23.57,
-      "vol_annual": 0.26134484
+      "vol_annual": 0.26153166
     },
     {
       "symbol": "VZ",
       "name": "Verizon",
       "price": 50.18,
-      "vol_annual": 0.24715457
+      "vol_annual": 0.24730996
     },
     {
       "symbol": "CMCSA",
       "name": "Comcast",
       "price": 26.23,
-      "vol_annual": 0.30646313
+      "vol_annual": 0.30666645
     },
     {
       "symbol": "DIS",
       "name": "Walt Disney",
       "price": 130.729996,
-      "vol_annual": 0.24645886
+      "vol_annual": 0.24637685
     },
     {
       "symbol": "ABNB",
       "name": "Airbnb",
       "price": 185.179993,
-      "vol_annual": 0.34540025
+      "vol_annual": 0.34461658
     },
     {
       "symbol": "RTX",
       "name": "RTX Corporation",
       "price": 205.410004,
-      "vol_annual": 0.24410738
+      "vol_annual": 0.24402012
     },
     {
       "symbol": "LMT",
       "name": "Lockheed Martin",
       "price": 609.809998,
-      "vol_annual": 0.29273284
+      "vol_annual": 0.29293612
     },
     {
       "symbol": "NOC",
       "name": "Northrop Grumman",
       "price": 566.830017,
-      "vol_annual": 0.26630455
+      "vol_annual": 0.2665951
     },
     {
       "symbol": "GD",
       "name": "General Dynamics",
       "price": 374.880005,
-      "vol_annual": 0.21118305
+      "vol_annual": 0.21112975
     },
     {
       "symbol": "DE",
       "name": "Deere & Company",
       "price": 627.039978,
-      "vol_annual": 0.30240438
+      "vol_annual": 0.30223532
     },
     {
       "symbol": "ETN",
       "name": "Eaton",
       "price": 337.040009,
-      "vol_annual": 0.40109593
+      "vol_annual": 0.40133635
     },
     {
       "symbol": "EMR",
       "name": "Emerson Electric",
       "price": 162.600006,
-      "vol_annual": 0.30399302
+      "vol_annual": 0.30409018
     },
     {
       "symbol": "PH",
       "name": "Parker-Hannifin",
       "price": 946.02002,
-      "vol_annual": 0.26363036
+      "vol_annual": 0.26301136
     },
     {
       "symbol": "ITW",
       "name": "Illinois Tool Works",
       "price": 274.730011,
-      "vol_annual": 0.20762584
+      "vol_annual": 0.20716991
     },
     {
       "symbol": "MMM",
       "name": "3M",
       "price": 185.229996,
-      "vol_annual": 0.26462407
+      "vol_annual": 0.26374311
     },
     {
       "symbol": "UPS",
       "name": "United Parcel Service",
       "price": 112.339996,
-      "vol_annual": 0.29782575
+      "vol_annual": 0.29785722
     },
     {
       "symbol": "FDX",
       "name": "FedEx",
       "price": 303.070007,
-      "vol_annual": 0.27913114
+      "vol_annual": 0.27897488
     },
     {
       "symbol": "LOW",
       "name": "Lowe's",
       "price": 215.679993,
-      "vol_annual": 0.27144796
+      "vol_annual": 0.27146112
     },
     {
       "symbol": "TGT",
       "name": "Target",
       "price": 159.190002,
-      "vol_annual": 0.31405255
+      "vol_annual": 0.31140586
     },
     {
       "symbol": "NKE",
       "name": "Nike",
       "price": 32.389999,
-      "vol_annual": 0.37698508
+      "vol_annual": 0.37607678
     },
     {
       "symbol": "SBUX",
       "name": "Starbucks",
       "price": 103.440002,
-      "vol_annual": 0.27525079
+      "vol_annual": 0.27445341
     },
     {
       "symbol": "CMG",
       "name": "Chipotle Mexican Grill",
       "price": 36.080002,
-      "vol_annual": 0.41918532
+      "vol_annual": 0.41959617
     },
     {
       "symbol": "MAR",
       "name": "Marriott International",
       "price": 401.119995,
-      "vol_annual": 0.25436873
+      "vol_annual": 0.25382948
     },
     {
       "symbol": "HLT",
       "name": "Hilton Worldwide",
       "price": 351.769989,
-      "vol_annual": 0.22822379
+      "vol_annual": 0.22746218
     }
   ]
 }
