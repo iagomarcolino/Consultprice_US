@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25T02:34:37.959594+00:00",
+  "generated_at_utc": "2026-12-25T13:01:12.606736+00:00",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -441,8 +441,8 @@
     {
       "symbol": "CRWD",
       "name": "CrowdStrike",
-      "price": null,
-      "vol_annual": null
+      "price": 259.640015,
+      "vol_annual": 0.53153969
     },
     {
       "symbol": "RGNT",
