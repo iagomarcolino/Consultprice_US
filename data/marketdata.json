@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T14:28:59.308516+00:00",
+  "generated_at_utc": "2027-01-02T02:41:31.804378+00:00",
   "source": "yfinance",
   "interval": "1d",
   "lookback": "400d",
@@ -291,8 +291,8 @@
     {
       "symbol": "V",
       "name": "Visa",
-      "price": 434.23999,
-      "vol_annual": 0.21815599
+      "price": null,
+      "vol_annual": null
     },
     {
       "symbol": "COHR",
